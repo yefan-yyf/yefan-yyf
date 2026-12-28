@@ -10,15 +10,15 @@
 
 把六爻、奇门与 AI 诊断，和抖音千川多账户投放看板放进同一个可自部署的网页工作台。后端使用 Python 标准库，前端为原生 JS/CSS，无构建步骤；写操作默认关闭，配置、Key 与业务数据留在本机。
 
-- **玄学小参考（六爻 / 奇门）**：本地排盘与专业层，奇门支持拆补、置闰、茅山三法定局；六爻有 AI 初读、奇门有 AI 白话翻译，两者均可在校验通过后追问；排盘本身不联网，AI 默认关闭
-- **AI 助手**：计划诊断、账户诊断、六爻、奇门四个模块；支持自有 Key 保存在本机、按模块开启与手动触发；初读校验、追问与记录检索，失败不伪装成规则结果，不自动执行投放
+- **玄学小参考（六爻 / 奇门）**：本地排盘与专业层，奇门支持拆补、置闰、茅山三法定局；六爻与奇门由 AI 按盘面与规则要点直断解读，初读通过校验后可继续追问，记录行内展开并支持导出复盘长图 PNG；排盘本身不联网，AI 默认关闭
+- **AI 助手**：计划诊断、账户诊断、六爻、奇门四个模块；支持自有 Key 保存在本机、按模块开启与手动触发；初读校验、追问、记录检索与复盘长图导出，失败不伪装成 AI 结果，不自动执行投放
 - **投放工作台**：多账户整体看板、推商品与计划抽屉、直播与直播大屏、素材与调控、批量操作、飞书机器人与通知；写操作需要确认与回读
-- **开源与脱敏**：仓库不含真实密码、API Key、Token、Cookie 与账户 / 计划 / 达人数据，截图与演示数据均为虚构；保留品牌与桌宠，MIT 许可
+- **开源与脱敏**：截图与演示数据均为虚构，仓库不含真实密码、API Key、Token、Cookie 或真实账户 / 计划 / 达人数据；保留品牌与桌宠，MIT 许可；上线前仍请按 README 自查自己的配置与导出文件
 - **了解与获取**：[项目 README](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#features) · [六爻与奇门](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#feature-a) · [AI 助手](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#feature-b) · [快速开始](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#quickstart)
 
 ![油墩子千川投放助手 · 千川投放工作台（演示数据）](https://raw.githubusercontent.com/yefan-yyf/youdunzi-qianchuan-workbench/main/docs/images/dashboard.png)
 
-![油墩子千川投放助手 · 六爻排盘与 AI 解读（演示数据）](https://raw.githubusercontent.com/yefan-yyf/youdunzi-qianchuan-workbench/main/docs/images/liuyao.png)
+![油墩子千川投放助手 · 六爻与 AI 解读（演示数据）](https://raw.githubusercontent.com/yefan-yyf/youdunzi-qianchuan-workbench/main/docs/images/liuyao.png)
 
 ### [油墩子求职工作台](https://github.com/yefan-yyf/youdunzi-jobkit)
 
