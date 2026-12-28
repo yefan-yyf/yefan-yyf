@@ -4,6 +4,22 @@
 
 ## 正在做
 
+### [油墩子千川投放助手](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench)
+
+> 玄学小参考 + AI 助手 + 千川投放工作台：一个仓库，本地部署，数据留在自己手里。
+
+把六爻、奇门与 AI 诊断，和抖音千川多账户投放看板放进同一个可自部署的网页工作台。后端使用 Python 标准库，前端为原生 JS/CSS，无构建步骤；写操作默认关闭，配置、Key 与业务数据留在本机。
+
+- **玄学小参考（六爻 / 奇门）**：本地排盘与专业层，奇门支持拆补、置闰、茅山三法定局；六爻有 AI 初读、奇门有 AI 白话翻译，两者均可在校验通过后追问；排盘本身不联网，AI 默认关闭
+- **AI 助手**：计划诊断、账户诊断、六爻、奇门四个模块；支持自有 Key 保存在本机、按模块开启与手动触发；初读校验、追问与记录检索，失败不伪装成规则结果，不自动执行投放
+- **投放工作台**：多账户整体看板、推商品与计划抽屉、直播与直播大屏、素材与调控、批量操作、飞书机器人与通知；写操作需要确认与回读
+- **开源与脱敏**：仓库不含真实密码、API Key、Token、Cookie 与账户 / 计划 / 达人数据，截图与演示数据均为虚构；保留品牌与桌宠，MIT 许可
+- **了解与获取**：[项目 README](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#features) · [六爻与奇门](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#feature-a) · [AI 助手](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#feature-b) · [快速开始](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#quickstart)
+
+![油墩子千川投放助手 · 千川投放工作台（演示数据）](https://raw.githubusercontent.com/yefan-yyf/youdunzi-qianchuan-workbench/main/docs/images/dashboard.png)
+
+![油墩子千川投放助手 · 六爻排盘与 AI 解读（演示数据）](https://raw.githubusercontent.com/yefan-yyf/youdunzi-qianchuan-workbench/main/docs/images/liuyao.png)
+
 ### [油墩子求职工作台](https://github.com/yefan-yyf/youdunzi-jobkit)
 
 本地优先的 AI 辅助求职工作台：把岗位库、证据对照、定制简历、投递跟进，以及传统文化趣味参考的「玄学小参考」放进一个只看你本机数据的网页。纯 Python 标准库 + 原生 JS/CSS，无构建步骤，克隆即可运行。
@@ -15,15 +31,6 @@
 
 ![油墩子求职工作台](https://raw.githubusercontent.com/yefan-yyf/youdunzi-jobkit/main/docs/screenshots/01-oracle-liuyao.png)
 
-### [油墩子千川投放助手](https://github.com/yefan-yyf/youdunzi-qianchuan-assistant)
-
-面向抖音千川多账户投手的私有化投放工作台：把看数据、查问题、批量调整、复盘放进一个本地部署的网页看板，并支持飞书机器人。
-
-- **数据自己掌握**：只使用 Python 标准库与原生 JS，无第三方依赖
-- **多账户一屏看**：看板、直播大屏、素材与计划管理
-- **可控的写操作**：写操作默认关闭，支持回读校验
-- **开箱可试跑**：[快速开始](https://github.com/yefan-yyf/youdunzi-qianchuan-assistant#快速开始本地试跑) · [功能全景](https://github.com/yefan-yyf/youdunzi-qianchuan-assistant#功能全景)
-
 ## 反馈与交流
 
-有想法、bug 或使用问题，欢迎到 [项目仓库](https://github.com/yefan-yyf/youdunzi-jobkit/issues) 或 [千川投放助手仓库](https://github.com/yefan-yyf/youdunzi-qianchuan-assistant/issues) 提 Issue。也欢迎 Star 支持持续更新。
+有想法、bug 或使用问题，欢迎到 [油墩子千川投放助手 Issues](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench/issues) 或 [油墩子求职工作台 Issues](https://github.com/yefan-yyf/youdunzi-jobkit/issues) 提 Issue。也欢迎 Star 支持持续更新。
