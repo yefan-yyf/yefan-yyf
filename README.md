@@ -4,7 +4,7 @@
 
 ## 正在做
 
-### [油墩子千川投放助手](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench)
+### [油墩子千川助手玄学版](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench)
 
 > 玄学小参考 + AI 助手 + 千川投放工作台：一个仓库，本地部署，数据留在自己手里。
 
@@ -16,9 +16,9 @@
 - **开源与脱敏**：截图与演示数据均为虚构，仓库不含真实密码、API Key、Token、Cookie 或真实账户 / 计划 / 达人数据；保留品牌与桌宠，MIT 许可；上线前仍请按 README 自查自己的配置与导出文件
 - **了解与获取**：[项目 README](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#features) · [六爻与奇门](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#feature-a) · [AI 助手](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#feature-b) · [快速开始](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench#quickstart)
 
-![油墩子千川投放助手 · 千川投放工作台（演示数据）](https://raw.githubusercontent.com/yefan-yyf/youdunzi-qianchuan-workbench/main/docs/images/dashboard.png)
+![油墩子千川助手玄学版 · 千川投放工作台（演示数据）](https://raw.githubusercontent.com/yefan-yyf/youdunzi-qianchuan-workbench/main/docs/images/dashboard.png)
 
-![油墩子千川投放助手 · 六爻与 AI 解读（演示数据）](https://raw.githubusercontent.com/yefan-yyf/youdunzi-qianchuan-workbench/main/docs/images/liuyao.png)
+![油墩子千川助手玄学版 · 六爻与 AI 解读（演示数据）](https://raw.githubusercontent.com/yefan-yyf/youdunzi-qianchuan-workbench/main/docs/images/liuyao.png)
 
 ### [油墩子求职工作台](https://github.com/yefan-yyf/youdunzi-jobkit)
 
@@ -33,4 +33,4 @@
 
 ## 反馈与交流
 
-有想法、bug 或使用问题，欢迎到 [油墩子千川投放助手 Issues](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench/issues) 或 [油墩子求职工作台 Issues](https://github.com/yefan-yyf/youdunzi-jobkit/issues) 提 Issue。也欢迎 Star 支持持续更新。
+有想法、bug 或使用问题，欢迎到 [油墩子千川助手玄学版 Issues](https://github.com/yefan-yyf/youdunzi-qianchuan-workbench/issues) 或 [油墩子求职工作台 Issues](https://github.com/yefan-yyf/youdunzi-jobkit/issues) 提 Issue。也欢迎 Star 支持持续更新。
